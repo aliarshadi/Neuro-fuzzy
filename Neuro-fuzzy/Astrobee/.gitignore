@@ -1,0 +1,7 @@
+# Ignorar carpeta de resultados pesados
+MonteCarlo/outputs/
+
+# Ignorar archivos temporales de MATLAB
+*.asv
+*.slxc
+*.mex*

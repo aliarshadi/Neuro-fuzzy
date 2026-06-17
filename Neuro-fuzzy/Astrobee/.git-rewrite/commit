@@ -1,0 +1,8 @@
+tree 205a6d721a5952da529c6cb19ad298fc71b9a84f
+parent fc9a98fad39694fa88c231953921559055fefcbe
+author CFloresUPM <cristian.flores@alumnos.upm.es> 1738064402 +0100
+committer CFloresUPM <cristian.flores@alumnos.upm.es> 1738064402 +0100
+
+ode45 function corrected
+
+the ode45 function has been corrected in such a way that a fixed time step is applied to correct the error in the representation of the applied torque, since with the variable time step, the values of the applied torque were interpolated and their representation was not correct.
